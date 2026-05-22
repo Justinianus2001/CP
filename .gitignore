@@ -1,0 +1,31 @@
+# C++ compiled executables & precompiled headers
+*.exe
+*.o
+*.out
+*.gch
+*.dll
+*.so
+*.dylib
+
+# Test cases / Input / Output files
+*.INP
+*.OUT
+*.in
+input.txt
+output.txt
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Databases
+*.db
+*.sqlite3
+
+# OS and IDE files
+.DS_Store
+.vscode/
+.idea/
+*.suo
+*.user
